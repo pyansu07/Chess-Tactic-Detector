@@ -1,0 +1,26 @@
+# Python cache files
+
+**pycache**/
+\*.py\[cod]
+
+# Virtual environment
+
+venv/
+
+# Stockfish binary (if included locally)
+
+stockfish\*
+\*.exe
+
+# Output files
+
+results.json
+
+# OS-specific files
+
+.DS\_Store
+Thumbs.db
+
+# Environment files
+
+.env
